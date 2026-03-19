@@ -9,7 +9,6 @@ Acceso a datos ya disponibles
 ✅ API
  - BOE
  - Borme
- - CENDOJ: 111302 sentencias sobre viviendas
  - 
 ✅ Supabase 
    - Etiquetas eficiencia energetica pisos 1200000
@@ -37,8 +36,8 @@ Agencias Inmobiliarias, Administradores De Fincas
 🅱️ Menos prioritarios 
  - Direcciones extraidas de los anuncios de pisos en alquiler en las diferentes plataformas 
 - Listado de precios medios por zona para detectar precios anormales
-⭕ Descartados
- - 
+   CENDOJ: 111302 sentencias sobre viviendas Civil, 38992 Socia, 495271 Contencioso / Penal https://www.poderjudicial.es/search/indexAN.jsp#
+- https://www.aproperties.es/pisos-alquiler-madrid scrapping 400 pisos verificados
 
 
 🆗 Otras tareas importantes para el desarrollo
@@ -46,6 +45,8 @@ Agencias Inmobiliarias, Administradores De Fincas
  - Establecer el diseño
  - Herramienta de extracción del texto del contrato
  - Validador DNI
+ - - https://www.mivau.gob.es/mapa-alquiler Scrapping datos zonas tensionmadsas y precios medios
+   - Zonas tensionadsa https://www.mivau.gob.es/vivienda/alquila-bien-es-tu-derecho/serpavi/consultar-zonas-de-mercado-residencial-tensionado
 
 Registros de empresas e industrias: La carta de servicios del Ministerio de Industria y Turismo detalla el acceso a múltiples listados y registros de empresas, tales como el Registro de Agrupaciones Empresariales Innovadoras, el registro para la certificación de empresas emergentes, el Registro Integrado Industrial o el Registro de Aparatos Eléctricos y Electrónicos
 . Por su parte, la Seguridad Social tiene entre sus competencias la inscripción de empresas, así como la afiliación, altas y bajas de los trabajadores
